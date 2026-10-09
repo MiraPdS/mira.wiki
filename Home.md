@@ -1,1 +1,47 @@
-Welcome to the mira wiki!
+# Mira — Wiki del proyecto
+
+**Mira** es una plataforma web de gestión de proyectos Scrum y Kanban: proyectos,
+backlog, tablero, roles y trazabilidad de los cambios. Proyecto del ramo
+**INF331 — Pruebas de Software** (UTFSM, segundo semestre 2026).
+
+Esta página es solo un índice. El detalle vive en cada página.
+
+## Cómo partir
+
+- [Instalación y ejecución local](https://github.com/MiraPdS/mira#puesta-en-marcha) (README)
+- [Cómo ejecutar las pruebas](https://github.com/MiraPdS/mira#pruebas) (README)
+- [Aplicación desplegada](https://mira-pds.vercel.app) — `ada@mira.dev` / `demo1234`
+- [Tablero Jira](https://bolgunn.atlassian.net/jira/software/projects/MIR/boards)
+- [Repositorio](https://github.com/MiraPdS/mira)
+
+## Entregas
+
+- [Entrega 1](Entrega-1)
+- [Entrega 2](Entrega-2) _(pendiente)_
+- [Entrega 3](Entrega-3) _(pendiente)_
+
+## Documentación del proyecto
+
+- [Proyecto - Resumen y alcance](Proyecto-Resumen-y-alcance)
+- [Proyecto - Requisitos y trazabilidad](Proyecto-Requisitos-y-trazabilidad)
+- [Proyecto - Arquitectura y tecnologías](Proyecto-Arquitectura-y-tecnologias)
+- [Proyecto - Estrategia de pruebas](Proyecto-Estrategia-de-pruebas)
+- [Proyecto - Supuestos y dependencias](Proyecto-Supuestos-y-dependencias)
+
+## Evidencias y recursos
+
+- [Proyecto - Evidencias](Proyecto-Evidencias)
+- [Integración continua (GitHub Actions)](https://github.com/MiraPdS/mira/actions/workflows/ci.yml)
+
+> ⏳ Se completa en MIR-28: enlace al release y tag `v1.0-entrega1`.
+
+## Equipo
+
+| Integrante | Área a cargo |
+| --- | --- |
+| Benjamín Olguín | Cuenta, proyectos, infraestructura y entrega |
+| Isaías | Elementos de trabajo (CRUD y backlog) |
+| Mauro | Tablero Kanban y experiencia de usuario |
+| Diego | Equipo, permisos y colaboración |
+
+<!-- Generado desde docs/wiki/ en MiraPdS/mira. No editar aquí: se sobrescribe en el próximo sync. -->
